@@ -1,5 +1,8 @@
 import json
 import string
+from argon2 import PasswordHasher
+
+ph = PasswordHasher()
 
 def register():
 
@@ -26,6 +29,9 @@ def register():
         else:
             break
 
+    pasword = ph.hash(pasword)
+
+
     data_user = {
          "email" : email,
          "pasword" : pasword,
@@ -41,4 +47,4 @@ def register():
         json.dump(users, file, indent=4)
 
 
-register()
+register
