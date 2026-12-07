@@ -1,4 +1,5 @@
 import regis
+import login
 
 while True:
     print("======= MENU =======")
@@ -12,7 +13,7 @@ while True:
         regis.register()
 
     elif pilihan == "2":
-        print("appppppp")
+        login.loginn()
 
     elif pilihan == "3":
         break

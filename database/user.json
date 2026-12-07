@@ -14,5 +14,9 @@
     {
         "email": "Dafffa@vagyta.com",
         "pasword": "$argon2id$v=19$m=65536,t=3,p=4$k11o7MfgFyqkNBYBFJGRPg$H4Ky/uPZqdE0N4ksGBJr6iBDdpfBeYhUxbXzlwjPlQo"
+    },
+    {
+        "email": "Daffahlauh*o8987",
+        "pasword": "$argon2id$v=19$m=65536,t=3,p=4$BjGQBEnGJ70Na6b2wbH5HQ$ssnRUfMvZtDJbrdbwV99bG535nuodbbo6tca+ef0j7c"
     }
 ]
